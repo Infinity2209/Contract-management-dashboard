@@ -1,0 +1,133 @@
+UI/UX Developer Assignment – SaaS Contracts Dashboard
+
+Build a React + Tailwind single-page application (SPA) that simulates a SaaS contracts management dashboard. The app should allow users to:
+	1.	Login
+	2.	Upload files (mocked)
+	3.	View a contracts dashboard (list + filters)
+	4.	Explore contract insights (clauses, AI risks, evidence)
+
+This assignment will test your ability to design and build a modern, scalable SaaS UI that consumes APIs, handles states gracefully, and provides a smooth user experience.
+
+Requirements
+
+Tech Stack (mandatory)
+	•	React (functional components, hooks only — no class components)
+	•	Tailwind CSS (no Bootstrap, no inline CSS)
+	•	State management: Context API or Redux (your choice)
+	•	Deployment: Vercel or Netlify (free tiers are fine)
+	•	Code: Public GitHub repo with README (setup instructions, decisions made)
+
+⸻
+
+Screens to Build
+
+1. Login Page
+	•	Username + password fields, login button.
+	•	Mock auth: accept any username, password must be test123.
+	•	On successful login → save a mock JWT in state/localStorage and navigate to dashboard.
+
+2. Contracts Dashboard
+	•	Layout:
+	•	Sidebar: Contracts, Insights, Reports, Settings
+	•	Topbar: user profile dropdown
+	•	Main content:
+	•	Table of contracts (from API below).
+	•	Columns: Contract Name, Parties, Expiry Date, Status, Risk Score.
+	•	Search bar: search by name or parties.
+	•	Filters: Status (Active, Expired, Renewal Due), Risk (Low, Medium, High).
+	•	Pagination: 10 rows per page.
+	•	States: Loading, Empty (“No contracts yet”), Error.
+
+3. Contract Detail Page
+	•	Metadata: Contract title, parties, start & expiry dates, status, risk score.
+	•	Clauses section → cards with:
+	•	Clause title
+	•	Short summary
+	•	Confidence score
+	•	AI Insights section → list of risks & recommendations with severity labels.
+	•	Evidence panel → side drawer with retrieved snippets + relevance scores.
+
+4. Upload Modal
+	•	Drag & drop OR browse to select files.
+	•	Show list of uploaded files with status: Uploading, Success, Error.
+	•	Simulate upload with a timeout (no backend needed).
+
+⸻
+
+Mock API (use fetch/axios)
+
+Host this JSON locally (e.g., /public/contracts.json) or fetch via mock API routes.
+
+Contracts List (GET /contracts)
+
+[
+  {
+    "id": "c1",
+    "name": "MSA 2025",
+    "parties": "Microsoft & ABC Corp",
+    "expiry": "2025-12-31",
+    "status": "Active",
+    "risk": "Medium"
+  },
+  {
+    "id": "c2",
+    "name": "Network Services Agreement",
+    "parties": "TelNet & ABC Corp",
+    "expiry": "2025-10-10",
+    "status": "Renewal Due",
+    "risk": "High"
+  }
+]
+
+Contract Detail (GET /contracts/:id)
+
+{
+  "id": "c1",
+  "name": "MSA 2025",
+  "parties": "Microsoft & ABC Corp",
+  "start": "2023-01-01",
+  "expiry": "2025-12-31",
+  "status": "Active",
+  "risk": "Medium",
+  "clauses": [
+    { "title": "Termination", "summary": "90 days notice period.", "confidence": 0.82 },
+    { "title": "Liability Cap", "summary": "12 months’ fees limit.", "confidence": 0.87 }
+  ],
+  "insights": [
+    { "risk": "High", "message": "Liability cap excludes data breach costs." },
+    { "risk": "Medium", "message": "Renewal auto-renews unless cancelled 60 days before expiry." }
+  ],
+  "evidence": [
+    { "source": "Section 12.2", "snippet": "Total liability limited to 12 months’ fees.", "relevance": 0.91 }
+  ]
+}
+
+
+⸻
+
+Deliverables
+	1.	GitHub Repo (Public)
+	•	Clean folder structure (components, hooks, pages).
+	•	README with:
+	•	Setup instructions
+	•	Tech stack choices
+	•	Assumptions made
+	2.	Deployment Link
+	•	Working demo hosted on Vercel or Netlify.
+	•	Must be accessible without login.
+	3.	UI/UX Expectations
+	•	Clean, modern design.
+	•	Responsive (desktop & mobile).
+	•	Proper handling of states: loading, empty, error, success.
+	•	Smooth navigation between pages.
+
+
+Evaluation Criteria
+	•	UI/UX Quality (20 pts) → Layout clarity, spacing, typography, responsiveness.
+	•	React & Tailwind Skills (20 pts) → Component structure, hooks usage, clean Tailwind utility classes.
+	•	API Consumption (20 pts) → Fetching mock APIs, handling loading/error gracefully, no hardcoding.
+	•	Code Quality (20 pts) → Reusable components, modularity, comments, clear naming conventions.
+	•	Deployment (10 pts) → Working demo link, seamless navigation.
+	•	Attention to Detail (10 pts) → Empty states, error states, mobile responsiveness.
+
+Total: 100 points

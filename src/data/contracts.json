@@ -1,0 +1,178 @@
+[
+    {
+        "id": "c1",
+        "name": "MSA 2025",
+        "parties": "Microsoft & ABC Corp",
+        "expiry": "2025-12-31",
+        "status": "Active",
+        "risk": "Medium"
+    },
+    {
+        "id": "c2",
+        "name": "Network Services Agreement",
+        "parties": "TelNet & ABC Corp",
+        "expiry": "2025-10-10",
+        "status": "Renewal Due",
+        "risk": "High"
+    },
+    {
+        "id": "c3",
+        "name": "Software License Agreement",
+        "parties": "Adobe & XYZ Ltd",
+        "expiry": "2024-08-15",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c4",
+        "name": "Cloud Hosting Contract",
+        "parties": "AWS & TechStart Inc",
+        "expiry": "2026-03-20",
+        "status": "Active",
+        "risk": "Medium"
+    },
+    {
+        "id": "c5",
+        "name": "Consulting Services Agreement",
+        "parties": "Deloitte & Global Corp",
+        "expiry": "2024-11-30",
+        "status": "Pending",
+        "risk": "Medium"
+    },
+    {
+        "id": "c6",
+        "name": "Partnership Agreement",
+        "parties": "IBM & Innovate Solutions",
+        "expiry": "2027-01-15",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c7",
+        "name": "Data Processing Agreement",
+        "parties": "Google & DataSecure Ltd",
+        "expiry": "2025-06-30",
+        "status": "Renewal Due",
+        "risk": "High"
+    },
+    {
+        "id": "c8",
+        "name": "Maintenance Contract",
+        "parties": "Cisco & NetWorks Inc",
+        "expiry": "2024-09-10",
+        "status": "Expired",
+        "risk": "High"
+    },
+    {
+        "id": "c9",
+        "name": "Franchise Agreement",
+        "parties": "Starbucks & Local Cafe",
+        "expiry": "2028-05-22",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c10",
+        "name": "Supply Chain Agreement",
+        "parties": "Toyota & AutoParts Co",
+        "expiry": "2026-12-01",
+        "status": "Active",
+        "risk": "Medium"
+    },
+    {
+        "id": "c11",
+        "name": "Marketing Services Contract",
+        "parties": "Meta & BrandBoost Agency",
+        "expiry": "2025-04-18",
+        "status": "Pending",
+        "risk": "Medium"
+    },
+    {
+        "id": "c12",
+        "name": "Intellectual Property License",
+        "parties": "Apple & TechInnovate",
+        "expiry": "2029-07-30",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c13",
+        "name": "Construction Agreement",
+        "parties": "Bechtel & City Council",
+        "expiry": "2025-11-25",
+        "status": "Renewal Due",
+        "risk": "High"
+    },
+    {
+        "id": "c14",
+        "name": "Healthcare Services Contract",
+        "parties": "Mayo Clinic & HealthNet",
+        "expiry": "2026-08-14",
+        "status": "Active",
+        "risk": "Medium"
+    },
+    {
+        "id": "c15",
+        "name": "Financial Services Agreement",
+        "parties": "JPMorgan & FinTech Solutions",
+        "expiry": "2027-02-28",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c16",
+        "name": "Transportation Agreement",
+        "parties": "FedEx & Logistics Pro",
+        "expiry": "2025-09-05",
+        "status": "Pending",
+        "risk": "Medium"
+    },
+    {
+        "id": "c17",
+        "name": "Research Collaboration",
+        "parties": "Pfizer & BioTech Labs",
+        "expiry": "2028-10-31",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c18",
+        "name": "Event Management Contract",
+        "parties": "Live Nation & EventMasters",
+        "expiry": "2024-12-20",
+        "status": "Expired",
+        "risk": "High"
+    },
+    {
+        "id": "c19",
+        "name": "Telecommunications Agreement",
+        "parties": "Verizon & CommTech Inc",
+        "expiry": "2026-05-12",
+        "status": "Active",
+        "risk": "Medium"
+    },
+    {
+        "id": "c20",
+        "name": "Environmental Services Contract",
+        "parties": "EPA & GreenSolutions",
+        "expiry": "2027-06-15",
+        "status": "Renewal Due",
+        "risk": "High"
+    },
+    {
+        "id": "c21",
+        "name": "Education Partnership",
+        "parties": "Harvard & EdTech Corp",
+        "expiry": "2029-03-10",
+        "status": "Active",
+        "risk": "Low"
+    },
+    {
+        "id": "c22",
+        "name": "Real Estate Lease",
+        "parties": "CBRE & OfficeSpace Ltd",
+        "expiry": "2025-07-01",
+        "status": "Pending",
+        "risk": "Medium"
+    }
+]
